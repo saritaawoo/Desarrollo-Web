@@ -1,0 +1,116 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Fondo de la página */
+body {
+  background-color: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Tarjeta del perfil */
+.card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 750px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Encabezado de la tarjeta */
+.card-header {
+  background: linear-gradient(135deg, #4a90e2, #0077b6);
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.card-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Cuerpo de la tarjeta */
+.card-body {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 20px;
+}
+
+/* Imagen del perfil */
+.image {
+  flex: 1 1 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.image img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #4a90e2;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Detalles del perfil */
+.detalles {
+  flex: 2 1 450px;
+  padding-left: 25px;
+}
+
+.detalles h3 {
+  color: #333333;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  border-left: 5px solid #4a90e2;
+  padding-left: 10px;
+}
+
+.detalles p {
+  color: #555555;
+  line-height: 1.8;
+  font-size: 1rem;
+  text-align: justify;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .card-body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detalles {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .detalles h3 {
+    border-left: none;
+    padding-left: 0;
+  }
+}
